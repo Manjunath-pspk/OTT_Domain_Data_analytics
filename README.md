@@ -57,9 +57,3 @@ The datasets used for this analysis are provided in the `data/` folder:
 *Which plans have higher inactivity rates (helps target retention offers).*
 
 ---
-
-## ▶ How to Run Locally
-1. Clone the repository:
-```bash
-git clone https://github.com/AdityPriya/OTT-Domain-Data-Analytics-Jio-Hotstar.git
-cd OTT-Domain-Data-Analytics-Jio-Hotstar
